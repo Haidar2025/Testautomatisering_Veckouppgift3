@@ -1,0 +1,32 @@
+# Ignore PDF assignment files
+*.pdf
+
+# Ignore extracted text files (from pdf_reader.py)
+*_content.txt
+Veckouppgift3.txt
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
