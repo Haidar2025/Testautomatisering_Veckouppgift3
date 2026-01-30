@@ -1,7 +1,7 @@
 # Ignore PDF assignment files
 *.pdf
 
-# Ignore extracted text files (from pdf_reader.py)
+# Ignore extracted text files
 *_content.txt
 Veckouppgift3.txt
 
